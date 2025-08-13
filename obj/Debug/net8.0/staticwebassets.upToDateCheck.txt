@@ -1,0 +1,3 @@
+wwwroot\manuales\Manual_Usuario_BlueControl.pdf
+wwwroot\garantias\Certificado_Garantia_BlueControl.pdf
+wwwroot\qrs\QrApp.jpg
